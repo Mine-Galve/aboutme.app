@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    android:fitsSystemWindows="true">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingBottom="16dp">
+
+
+        <ImageView
+            android:id="@+id/member1"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:src="@drawable/member1"
+            android:contentDescription="@string/profile_image_desc"
+            android:scaleType="centerCrop"
+            android:adjustViewBounds="true"
+            android:layout_margin="4dp"/>
+
+        <ImageView
+            android:id="@+id/member2"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:src="@drawable/member2"
+            android:contentDescription="@string/profile_image_desc"
+            android:scaleType="centerCrop"
+            android:adjustViewBounds="true"
+            android:layout_margin="4dp"/>
+
+        <ImageView
+            android:id="@+id/member3"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:src="@drawable/member3"
+            android:contentDescription="@string/profile_image_desc"
+            android:scaleType="centerCrop"
+            android:adjustViewBounds="true"
+            android:layout_margin="4dp"/>
+
+        <ImageView
+            android:id="@+id/member4"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:src="@drawable/member4"
+            android:contentDescription="@string/profile_image_desc"
+            android:scaleType="centerCrop"
+            android:adjustViewBounds="true"
+            android:layout_margin="4dp"/>
+
+        <ImageView
+            android:id="@+id/member5"
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:src="@drawable/member5"
+            android:contentDescription="@string/profile_image_desc"
+            android:scaleType="centerCrop"
+            android:adjustViewBounds="true"
+            android:layout_margin="4dp"/>
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/name_text"
+        style="@style/NameStyle"
+        android:text="Noel Jose Villalveto\nMine Galve\nFrance Esclamado\nLuke Jamis\nMartin Alamo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+
+    <EditText
+        android:id="@+id/nickname_edit"
+        style="@style/NameStyle"
+        android:hint="What is your Group?"
+        android:inputType="textPersonName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/nickname_text"
+        style="@style/NameStyle"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"/>
+
+
+    <Button
+        android:id="@+id/done_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DONE"
+        android:layout_gravity="center_horizontal"/>
+
+
+    <ImageView
+        android:id="@+id/star_image"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@android:drawable/btn_star_big_on"
+        android:contentDescription="@string/star_desc"
+        android:layout_gravity="center_horizontal"/>
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/all_bios_textview"
+                style="@style/NameStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/roboto"
+                android:lineSpacingMultiplier="1.2"
+                android:padding="16dp"
+                android:text="@string/all_bios"/>
+        </LinearLayout>
+    </ScrollView>
+
+
+
+</LinearLayout>

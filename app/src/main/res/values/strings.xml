@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">About Me</string>
+    <string name="star_desc">Star icon</string>
+    <string name="profile_image_desc">Profile image</string>
+
+    <string name="all_bios">
+Hi, my name is Thirdy.\n
+I enjoy learning new things and exploring new ideas.\n
+I like spending time with friends, listening to music, and playing games.\n
+I believe in staying positive and making the most out of every day.\n\n
+
+My name is Mine Galve.\n
+I live in Butuan City. \n
+Things that I enjoy whenever I have free time are cooking and eating.\n\n
+
+My name is Luke Floren Aaron D. Jamis.\n
+I live in El Salvador City.\n
+I enjoy doing things that help me unwind and forget about work and stress.\n
+Playing games lets me escape into different worlds, while singing helps me relax and express myself.\n
+Both bring me joy and keep me balanced.\n\n
+
+I am Martin S. Alamo.\n
+I live in Kisanlu Subdivision Iponan CDO.\n
+I am currently 20 years old.\n
+My hobbies are playing sports and online games.\n\n
+
+Hi! I’m France Esclamado.\n
+I’m a motivated student who enjoys learning new things.\n
+In my free time, I like reading, listening to music, and spending time with my friends.\n\n
+</string>
+
+</resources>
